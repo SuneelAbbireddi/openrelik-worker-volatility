@@ -1,0 +1,32 @@
+[project]
+name = "openrelik-worker-volatility"
+version = "0.1.0"
+description = "OpenRelik worker for memory dump analysis with Volatility 3 (Windows/Linux/macOS)."
+readme = "README.md"
+requires-python = ">=3.11,<4.0"
+license = { text = "Apache-2.0" }
+authors = [
+    { name = "Suneel Abbireddi", email = "suneelabbireddi@gmail.com" },
+]
+keywords = ["openrelik", "volatility", "memory-forensics", "dfir", "celery"]
+dependencies = [
+    "celery[redis]>=5.4.0,<6.0.0",
+    "openrelik-worker-common>=0.17.0",
+    "volatility3>=2.28.0",
+    "yara-python>=4.5.1,<5",
+    "capstone>=5.0.3,<6",
+    "pycryptodome>=3.21.0,<4",
+    "pefile>=2024.8.26",
+]
+
+[project.urls]
+Homepage = "https://github.com/SuneelAbbireddi/openrelik-worker-volatility"
+Repository = "https://github.com/SuneelAbbireddi/openrelik-worker-volatility"
+Issues = "https://github.com/SuneelAbbireddi/openrelik-worker-volatility/issues"
+
+[dependency-groups]
+test = [
+    "pytest",
+    "pytest-cov>=5.0.0,<6.0.0",
+    "pytest-mock>=3.14.0,<4.0.0",
+]

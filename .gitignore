@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# uv
+uv.lock
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Local memory samples / worker output (never commit forensic data)
+samples/
+*.raw
+*.vmem
+*.lime
+*.dmp
+*.mem
+*.body
+*.jsonl

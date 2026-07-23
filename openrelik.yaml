@@ -1,0 +1,15 @@
+# Showcase this worker on https://openrelik.org/marketplace
+publish: true
+
+# Worker Metadata. This section is required.
+display_name: Volatility 3
+description: >-
+  Memory dump analysis with Volatility 3. Runs OS-namespaced plugins for
+  Windows, Linux and macOS and emits JSONL per plugin plus an optional
+  TSK/mactime timeline body file for the Plaso/Timesketch pipeline.
+
+# Third-Party Tools Used by the Worker.
+tools:
+  - display_name: Volatility 3
+    description: The volatile memory extraction and analysis framework.
+    url: https://github.com/volatilityfoundation/volatility3
